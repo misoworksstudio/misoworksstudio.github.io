@@ -7,7 +7,7 @@ MisoWorks の GitHub の「一番上の場所」https://misoworksstudio.github.i
 | ファイル | 役割 |
 |---|---|
 | `app-ads.txt` | AdMob の確認用(https://misoworksstudio.github.io/app-ads.txt )。「このアプリの広告枠は本当に MisoWorks のもの」と証明する 1 行。AdMob は、Google Play のストアの「ウェブサイト」のドメインの一番上にあるこのファイルを読みに来る。**中身の `pub-…` は AdMob のアカウントの番号で、公開してよいもの**(だれでも見られる場所に置くのが決まり)。同じ AdMob のアカウントなので、Pure Blocks・Monochro・これからのゲームも、この 1 行で全部まかなえる |
-| `index.html` | https://misoworksstudio.github.io/ を開いた人を、公式サイト `/misoworks-site/` へ移す |
+| `index.html` | https://misoworksstudio.github.io/ の入口のページ(「公式サイトへ」のボタン)。**自動で移らない形にしてある**(2026-12-31。Google の検索結果のサイト名を「MisoWorks」にするため。Google はこの一番上のページでサイト名を決めるので、自動で移るページに戻さない) |
 | `robots.txt` | 検索エンジンに「全部見てよい」と伝え、ページの一覧(サイトマップ)の場所を教える(2026-12-31) |
 | `sitemap.xml` | この場所の直下にあるゲームのページの一覧(今は Credit Breaker の `/credit-breaker/`。別のリポジトリ)。**ブラウザで遊べるゲームのページを足したら、ここにも 1 行足す**。公式サイトのページの一覧は `misoworks-site/sitemap.xml`(自動) |
 | `google….html` | Google Search Console の持ち主の確認用。**消さない**(消すと確認が外れる) |

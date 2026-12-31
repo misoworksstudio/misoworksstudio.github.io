@@ -1,19 +1,43 @@
 <!DOCTYPE html>
-<!-- https://misoworksstudio.github.io/ を開いた人を、公式サイト(/misoworks-site/)へ移すだけのページ -->
+<!--
+  https://misoworksstudio.github.io/ の入口のページ。公式サイト(/misoworks-site/)へのリンクを置く。
+  2026-12-31: 前はすぐ公式サイトへ移るだけのページだったが、Google の検索結果のサイト名が「GitHub Pages documentation」になっていたので、
+  Google に「このサイトの名前は MisoWorks」と伝えるため、移らないページにした(Google はドメインの一番上のページでサイト名を決める。自動で移るページだと読み取れない)。
+  下の application/ld+json は Google に名前を伝える印(プログラムではない)。名前を変えるときは title・og:site_name・name をそろえる
+-->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=/misoworks-site/">
-<link rel="canonical" href="https://misoworksstudio.github.io/misoworks-site/">
 <title>MisoWorks</title>
+<meta name="description" content="個人でゲームを開発している MisoWorks の入口です。公式サイトで、作ったゲームの紹介と開発のブログを載せています。">
+<link rel="canonical" href="https://misoworksstudio.github.io/">
+<meta property="og:site_name" content="MisoWorks">
+<meta property="og:title" content="MisoWorks">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://misoworksstudio.github.io/">
+<meta property="og:image" content="https://misoworksstudio.github.io/misoworks-site/assets/images/ogp.png">
+<link rel="icon" href="/misoworks-site/assets/images/favicon.ico" sizes="16x16 32x32 48x48">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "MisoWorks",
+  "url": "https://misoworksstudio.github.io/"
+}
+</script>
 <style>
-  body { margin: 0; padding: 40px 20px; font-family: system-ui, sans-serif; background: #121417; color: #F2F2F2; }
-  a { color: #7FE7C4; }
-  @media (prefers-color-scheme: light) { body { background: #FAFAF8; color: #1D2024; } a { color: #0B7A5C; } }
+  body { margin: 0; padding: 72px 20px; font-family: system-ui, sans-serif; background: #121417; color: #F2F2F2; text-align: center; line-height: 1.9; }
+  h1 { font-size: 28px; font-weight: 400; margin: 0 0 12px; }
+  h1 b { font-weight: 700; }
+  p { margin: 0 0 28px; color: #9CA3AC; }
+  a.btn { display: inline-block; padding: 12px 28px; min-height: 20px; border-radius: 8px; background: #7FE7C4; color: #121417; font-weight: 700; text-decoration: none; }
+  @media (prefers-color-scheme: light) { body { background: #FAFAF8; color: #1D2024; } p { color: #5E656E; } }
 </style>
 </head>
 <body>
-<p>MisoWorks の公式サイトへ移動します。自動で移らないときは、<a href="/misoworks-site/">こちら</a>を押してください。</p>
+<h1><b>Miso</b>Works</h1>
+<p>個人でゲームを開発しています。</p>
+<a class="btn" href="/misoworks-site/">公式サイトへ</a>
 </body>
 </html>
