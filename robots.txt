@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://misoworksstudio.github.io/sitemap.xml
+Sitemap: https://misoworksstudio.github.io/misoworks-site/sitemap.xml
